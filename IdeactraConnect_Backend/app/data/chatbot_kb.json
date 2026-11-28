@@ -1,0 +1,402 @@
+{
+  "greetings": {
+    "keywords": ["hello", "hi", "hey", "greetings", "good morning", "good afternoon", "good evening", "howdy", "hola", "hi there"],
+    "responses": [
+      "Hello! I am your Career Coach AI. How can I help you today?",
+      "Hi! Ready to boost your career? Ask me about placements, resumes, DSA, or system design!",
+      "Welcome! What career advice or tech topic would you like to explore today?",
+      "Hey! Let's get you prepared for your dream job. What are we working on today?",
+      "Hello there! I'm here to guide you with interview prep, resumes, roadmaps, and coding. What's on your mind?"
+    ]
+  },
+  "resume": {
+    "keywords": ["resume", "cv", "curriculum vitae", "biodata", "resume formatting", "writing resume"],
+    "responses": [
+      "Keep your resume strictly to one page unless you have 5+ years of experience. Use clean font sizing (10-12pt).",
+      "Quantify your achievements using the formula: *Accomplished X, measured by Y, by doing Z* (e.g., 'Reduced API latency by 20% by implementing Redis caching').",
+      "Structure your resume in a standard order: Contact Details, Education, Technical Skills, Projects, Work Experience, and Certifications.",
+      "Never include generic paragraphs like objective statements. Use a professional summary focusing on your technical achievements instead.",
+      "Tailor your resume for each job role. Match the skills mentioned in your projects to the keywords in the job description."
+    ]
+  },
+  "ats": {
+    "keywords": ["ats", "ats-friendly", "applicant tracking", "parser", "ats compliance", "resume parsing"],
+    "responses": [
+      "ATS systems parse resumes in simple formats. Avoid tables, double columns, graphics, or text boxes that confuse parsers.",
+      "Save your resume as a text-searchable PDF (never an image) to ensure the ATS parser can read your words properly.",
+      "Use standard heading names like 'Experience', 'Education', 'Projects', and 'Skills' so the ATS categorizes your data accurately.",
+      "Avoid fancy graphics, progress bars, or charts. They cannot be read by ATS systems and often lead to automatic rejection.",
+      "Ensure you match the exact spelling of technologies from the job description (e.g., if it says 'ReactJS', don't write just 'React')."
+    ]
+  },
+  "interview": {
+    "keywords": ["interview", "interview prep", "job interview", "interviewing", "interviews"],
+    "responses": [
+      "Mock interviews are crucial. Practice explaining your projects out loud to check your speaking pace and clarity.",
+      "Research the company's domain, recent achievements, tech stack, and values before walking into the interview.",
+      "Always prepare 2-3 thoughtful questions to ask the interviewer at the end (e.g., 'What is the biggest technical challenge your team is facing?').",
+      "During technical discussions, think out loud. Interviewers care more about your problem-solving process than just the final answer.",
+      "Be honest. If you don't know the answer to a question, admit it and explain how you would go about finding the solution."
+    ]
+  },
+  "hr_questions": {
+    "keywords": ["hr", "hr questions", "hr interview", "behavioral", "tell me about yourself", "weakness", "strength"],
+    "responses": [
+      "For 'Tell me about yourself', use the Present-Past-Future formula: Introduce current role/studies, highlight past key projects, and explain why this role fits your future.",
+      "Use the STAR method (Situation, Task, Action, Result) to answer behavioral questions like 'Tell me about a time you handled conflict'.",
+      "When discussing weaknesses, choose a real but minor professional area (e.g., public speaking) and immediately explain the actions you are taking to improve it.",
+      "For 'Why should we hire you?', focus on how your specific skills align directly with the core requirements of the job description.",
+      "When asked where you see yourself in 5 years, emphasize growth, building expertise in your stack, and taking on leadership responsibilities."
+    ]
+  },
+  "technical_interview": {
+    "keywords": ["technical interview", "tech round", "live coding", "whiteboard", "coding interview"],
+    "responses": [
+      "For live coding, clarify the requirements and inputs/outputs before writing any code. Discuss edge cases first.",
+      "State the naive solution (brute force) first, calculate its complexity, and then explain how you plan to optimize it.",
+      "Revise core computer science subjects (DBMS, OOPs, OS, Computer Networks) as they are frequently tested in technical rounds.",
+      "Make sure you can dry-run your code manually on a whiteboard or online editor using a simple test case.",
+      "Keep variables and functions cleanly named during the coding test. Write modular code instead of one massive function."
+    ]
+  },
+  "dsa": {
+    "keywords": ["dsa", "leetcode", "algorithm", "data structure", "data structures", "algorithms", "array", "tree", "graph", "linked list", "stack", "queue", "dynamic programming", "dp"],
+    "responses": [
+      "Start with basic data structures (Arrays, Hashing, Two Pointers, Sliding Window) before moving to trees and dynamic programming.",
+      "Instead of memorizing solutions, learn to identify patterns like Depth-First Search (DFS), Breadth-First Search (BFS), Binary Search, and Backtracking.",
+      "Understand Big-O notation. You must be able to calculate the time and space complexity of every algorithm you write.",
+      "Practice consistently. Solving 2 medium LeetCode questions daily is better than solving 20 in one day and stopping for a week.",
+      "Make sure you understand the tradeoffs of different structures (e.g., HashMaps give O(1) lookups but require more memory than Arrays)."
+    ]
+  },
+  "programming": {
+    "keywords": ["programming", "coding", "software language", "learn coding", "coding basics"],
+    "responses": [
+      "To learn programming, focus heavily on logic building. Write pseudocode on paper before typing in an IDE.",
+      "Solve simple logic puzzles, implement basic math formulas in code, and practice debugging early to build confidence.",
+      "Stick to one programming language (like C++, Java, or Python) until you master its core syntax and object-oriented features.",
+      "Make habit of reading other developers' code on GitHub to understand standard coding structures and best practices.",
+      "Never copy-paste code you do not understand. Type it out line-by-line and research the functions you are using."
+    ]
+  },
+  "c": {
+    "keywords": ["c language", "c programming", "learn c", "c basics"],
+    "responses": [
+      "**C** is a procedural, low-level programming language developed in 1972 by Dennis Ritchie.\n\n* **Features**: Direct memory access via pointers, structural syntax, highly portable, and lightning fast execution.\n\n* **Applications**: Operating system kernels (Linux), embedded systems, compilers, and game development drivers.\n\n* **Example Code**:\n```c\n#include <stdio.h>\nint main() {\n    printf(\"Hello, C Programming!\\n\");\n    return 0;\n}\n```\n* **Career Relevance**: Crucial for embedded/firmware roles, system design, and building a foundation in memory management.",
+      "Pointers are a fundamental concept in C. A pointer is a variable that stores the memory address of another variable.",
+      "C does not have built-in classes or objects; it relies on `struct` to group different data types together.",
+      "Memory allocation in C is manual, utilizing functions like `malloc()`, `calloc()`, `realloc()`, and `free()` to avoid memory leaks.",
+      "Understanding C's compilation phases (Preprocessing, Compilation, Assembly, Linking) is highly valued in technical interviews."
+    ]
+  },
+  "cpp": {
+    "keywords": ["c++", "cpp", "cplusplus", "learn cpp"],
+    "responses": [
+      "**C++** is an extension of the C language that adds support for Object-Oriented Programming (OOP) principles.\n\n* **Features**: Multi-paradigm (procedural, OO, generic), Standard Template Library (STL) for fast structures, and manual memory control.\n\n* **Applications**: Game engines (Unreal Engine), high-frequency trading apps, operating systems, and browsers.\n\n* **Example Code**:\n```cpp\n#include <iostream>\nusing namespace std;\nint main() {\n    cout << \"Hello, C++!\" << endl;\n    return 0;\n}\n```\n* **Why Companies Use It**: Extremely efficient resource management and fast execution speed make it the standard for performance-critical systems.",
+      "The Standard Template Library (STL) in C++ provides pre-implemented vectors, maps, queues, and stacks, saving development time.",
+      "Object-Oriented Programming in C++ revolves around four pillars: Encapsulation, Abstraction, Inheritance, and Polymorphism.",
+      "C++ supports multiple inheritance, allowing a class to inherit from more than one base class.",
+      "C++ uses destructors (declared with `~`) to automatically release resources when an object goes out of scope."
+    ]
+  },
+  "java": {
+    "keywords": ["java", "learn java", "java basics", "jvm"],
+    "responses": [
+      "**Java** is a class-based, object-oriented, concurrent programming language designed to have minimal implementation dependencies.\n\n* **Features**: 'Write Once, Run Anywhere' (WORA) via the JVM, automatic garbage collection, and strong typing safety.\n\n* **Applications**: Android applications, enterprise web servers (Spring Boot), financial systems, and big data systems.\n\n* **Example Code**:\n```java\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, Java!\");\n    }\n}\n```\n* **Why Companies Use It**: High security, excellent platform independence, and solid multi-threading capabilities for large backend applications.",
+      "The Java Virtual Machine (JVM) compiles Java code into bytecode, which can run on any device with a JVM installed.",
+      "Java does not support multiple inheritance of classes to prevent ambiguity (the diamond problem), but supports it through Interfaces.",
+      "Java provides automatic garbage collection, meaning the runtime environment manages and frees heap memory automatically.",
+      "Spring Boot is Java's most popular framework for building robust, scalable production-ready microservices."
+    ]
+  },
+  "python": {
+    "keywords": ["python", "py", "python3", "python programming", "learn python"],
+    "responses": [
+      "**Python** is a high-level, interpreted, general-purpose programming language that emphasizes code readability.\n\n* **Features**: Dynamic typing, automatic memory management, and clean indentation syntax.\n\n* **Applications**: Web development (Django, FastAPI), Data Science, Machine Learning, Automation, Scripting.\n\n* **Example Code**:\n```python\ndef greet(name):\n    return f'Hello, {name}!'\nprint(greet('Developer'))\n```\n* **Why Companies Use It**: Fast development cycles, massive scientific libraries (NumPy, Pandas, TensorFlow), and ease of integration.",
+      "Python is dynamically typed, meaning you do not need to declare variable types explicitly when writing code.",
+      "List comprehensions in Python offer a concise way to create lists: `[x*x for x in range(10) if x % 2 == 0]`.",
+      "Python handles memory using reference counting and a cycle-detecting garbage collector.",
+      "FastAPI and Django are the most widely used Python backend frameworks for building robust REST APIs."
+    ]
+  },
+  "javascript": {
+    "keywords": ["javascript", "js", "es6", "vanilla js", "learn javascript"],
+    "responses": [
+      "**JavaScript** is a lightweight, interpreted, compiled programming language with first-class functions, famous for web scripting.\n\n* **Features**: Single-threaded, non-blocking asynchronous event loop, prototype-based OOP, and dynamic scripting.\n\n* **Applications**: Frontend logic, backend development (Node.js), mobile hybrid apps, and real-time messaging services.\n\n* **Example Code**:\n```javascript\nconst greet = (name) => `Hello, ${name}!`;\nconsole.log(greet('JavaScript User'));\n```\n* **Why Companies Use It**: It runs natively in browsers, enabling highly interactive user experiences and unified full-stack JS development.",
+      "JavaScript handles asynchronous processes using callbacks, promises, and the modern `async/await` syntax.",
+      "The JS event loop handles asynchronous callbacks by pushing them to the callback queue once the execution stack is empty.",
+      "Closures in JavaScript allow a nested function to access variables from its outer enclosing scope even after the outer function finishes.",
+      "Understanding ES6 features (arrow functions, destructuring, spread operator, modules) is highly recommended for frontend roles."
+    ]
+  },
+  "react": {
+    "keywords": ["react", "reactjs", "react.js", "frontend library", "virtual dom"],
+    "responses": [
+      "**React** is an open-source JavaScript library developed by Meta for building user interfaces, particularly single-page apps.\n\n* **Features**: Component-based architecture, Virtual DOM for optimized renders, and declarative UI states.\n\n* **Applications**: Responsive web applications, dashboards, single-page application (SPA) frontends.\n\n* **Example Code**:\n```jsx\nimport { useState } from 'react';\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  return <button onClick={() => setCount(count + 1)}>{count}</button>;\n}\n```\n* **Why Companies Use It**: High component reusability, modular structure, and massive developer ecosystem.",
+      "React uses a Virtual DOM to track changes and only updates the actual browser DOM where necessary, improving render performance.",
+      "React hooks (like `useState`, `useEffect`, and `useMemo`) let you use state and lifecycle methods inside functional components.",
+      "State represents data local to a component, whereas Props are immutable parameters passed down from a parent component.",
+      "React applications manage routing using `react-router-dom` and handle global state using Context API or Redux."
+    ]
+  },
+  "fastapi": {
+    "keywords": ["fastapi", "python backend", "fast api", "async api", "pydantic api"],
+    "responses": [
+      "**FastAPI** is a modern, fast (high-performance) web framework for building APIs with Python 3.8+ based on standard Python type hints.\n\n* **Features**: Extremely fast performance, automatic OpenAPI (Swagger) documentation, and native async support.\n\n* **Applications**: Backend microservices, machine learning model deployment, and high-performance REST APIs.\n\n* **Example Code**:\n```python\nfrom fastapi import FastAPI\napp = FastAPI()\n@app.get(\"/\")\ndef read_root():\n    return {\"hello\": \"world\"}\n```\n* **Why Companies Use It**: Dramatically reduces developer error rates, offers automatic API validation via Pydantic, and yields speeds matching Node/Go.",
+      "FastAPI automatically validates request payloads at runtime using Pydantic validation schemas.",
+      "FastAPI provides interactive documentation out of the box at the `/docs` path utilizing Swagger UI.",
+      "Using `async def` in FastAPI handlers allows the server to process concurrent requests on a single thread efficiently.",
+      "Dependency Injection in FastAPI allows reusable components (like database connections or auth checks) to be cleanly injected into route endpoints."
+    ]
+  },
+  "databases": {
+    "keywords": ["database", "databases", "dbms", "nosql", "relational database", "non-relational database"],
+    "responses": [
+      "Databases are organized collections of structured data. They are split into Relational (SQL) and Non-Relational (NoSQL).",
+      "Relational databases (PostgreSQL, MySQL) store data in structured tables. NoSQL databases (MongoDB) store unstructured data in documents.",
+      "ACID properties (Atomicity, Consistency, Isolation, Durability) ensure reliable transaction processing in relational databases.",
+      "Indexes in databases speed up query retrieval times but add overhead to insert/update write operations.",
+      "When designing databases, normalization reduces data redundancy, while denormalization increases read speeds in high-scale systems."
+    ]
+  },
+  "sql": {
+    "keywords": ["sql", "structured query language", "sql queries", "relational database query"],
+    "responses": [
+      "**SQL** is the standard language for dealing with Relational Databases.\n\n* **Features**: Declarative structure, schema validation, support for table joins, and complex aggregate groupings.\n\n* **Applications**: Accessing, updating, and manipulating data stored in relational database tables.\n\n* **Example Code**:\n```sql\nSELECT users.name, posts.title \nFROM users \nJOIN posts ON users.id = posts.user_id \nWHERE users.status = 'active';\n```\n* **Why Companies Use It**: Standardized queries, powerful transactional integrity, and optimized query execution engines.",
+      "SQL Joins (INNER, LEFT, RIGHT, FULL) are used to combine rows from two or more tables based on a related column between them.",
+      "SQL constraints (PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL) maintain data integrity across the database tables.",
+      "Aggregate functions (SUM, AVG, COUNT, MIN, MAX) perform calculations on a set of values and return a single result.",
+      "Prepared statements in SQL prevent SQL Injection attacks by parameterizing inputs instead of concatenating strings."
+    ]
+  },
+  "postgresql": {
+    "keywords": ["postgresql", "postgres", "pg", "relational sql database"],
+    "responses": [
+      "**PostgreSQL** is an advanced, enterprise-class, open-source object-relational database system.\n\n* **Features**: Support for both SQL and JSON queries, write-ahead logging (WAL), strong ACID compliance, and concurrency via MVCC.\n\n* **Applications**: Enterprise database systems, geospatial mapping (PostGIS), and relational web app storage.\n\n* **Example Code**:\n```sql\nCREATE TABLE users (\n    id SERIAL PRIMARY KEY,\n    username VARCHAR(50) UNIQUE NOT NULL,\n    created_at TIMESTAMP DEFAULT NOW()\n);\n```\n* **Why Companies Use It**: Highly extensible, handles complex analytical queries, and supports robust clustering and replication setups.",
+      "PostgreSQL supports JSONB columns, allowing you to store and query unstructured JSON data alongside relational tables.",
+      "Multi-Version Concurrency Control (MVCC) in PostgreSQL allows multiple users to read and write without locking tables.",
+      "PostgreSQL supports custom stored procedures, functions, and triggers to automate backend calculations directly in database layers.",
+      "Explain plans (`EXPLAIN ANALYZE <query>`) in PostgreSQL are used to inspect how the optimizer executes a query and diagnose slow performance."
+    ]
+  },
+  "apis": {
+    "keywords": ["api", "apis", "rest api", "endpoint", "restful", "http methods", "json api"],
+    "responses": [
+      "APIs (Application Programming Interfaces) allow different software applications to communicate and share data with each other.",
+      "REST APIs utilize HTTP methods (GET to read, POST to create, PUT to update, DELETE to remove) and return JSON payloads.",
+      "API endpoints should be versioned (e.g., `/api/v1/users`) to prevent breaking integrations when updating backend logic.",
+      "Use HTTP status codes appropriately: 200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 404 Not Found, and 500 Server Error.",
+      "API rate limiting prevents servers from being overwhelmed by limiting the number of requests a user can make in a given timeframe."
+    ]
+  },
+  "git": {
+    "keywords": ["git", "version control", "git commands", "commit", "branching"],
+    "responses": [
+      "**Git** is a free, open-source distributed version control system designed to handle everything from small to large projects.\n\n* **Features**: Branching model, localized staging area, distributed backups, and cryptographic commit history.\n\n* **Applications**: Code version tracking, multi-developer collaboration, and history rollbacks.\n\n* **Example Code**:\n```bash\ngit checkout -b feature-chat\ngit add .\ngit commit -m \"Add chatbot backend\"\ngit push origin feature-chat\n```\n* **Why Companies Use It**: Standard for collaborative software development, making branching and merging simple.",
+      "The staging area in Git allows you to review and select which code changes should be bundled into the next commit.",
+      "Git merge combines histories, whereas Git rebase rewrites the commit history by moving your changes to the tip of the target branch.",
+      "`git stash` temporarily shelves your local modifications so you can work on a clean branch without committing unfinished changes.",
+      "Always resolve merge conflicts by comparing the differences in your code manually before staging and completing the merge."
+    ]
+  },
+  "github": {
+    "keywords": ["github", "gh", "git hosting", "pull request", "pr", "repository"],
+    "responses": [
+      "**GitHub** is a cloud-based hosting service for Git repositories, providing collaboration tools and project management.",
+      "Pull Requests (PRs) allow developers to propose code changes on GitHub, trigger discussions, and perform code reviews.",
+      "GitHub Actions is a built-in CI/CD tool that automates compiling, testing, and deploying your code directly on commit.",
+      "A clean GitHub profile containing well-documented, pinned projects with README files acts as a portfolio for developers.",
+      "Forking a repository creates a personal copy of another developer's project, letting you make changes without affecting the original."
+    ]
+  },
+  "system_design": {
+    "keywords": ["system design", "scalability", "architecture", "load balancer", "cache", "database scale", "microservices"],
+    "responses": [
+      "System Design is the process of defining the architecture, components, and data flow of a system to meet scalability requirements.",
+      "Horizontal scaling adds more servers to your pool (scaling out), while vertical scaling adds resources like CPU/RAM to a single server (scaling up).",
+      "Load balancers distribute incoming network traffic across multiple servers, preventing any single server from becoming a bottleneck.",
+      "Caching (using Redis or Memcached) improves read performance by storing frequently accessed database queries in RAM.",
+      "Microservices split a large backend into smaller, independent services that communicate via lightweight protocols like REST or gRPC."
+    ]
+  },
+  "cloud_computing": {
+    "keywords": ["cloud", "cloud computing", "aws", "azure", "gcp", "serverless", "devops"],
+    "responses": [
+      "Cloud Computing is the on-demand delivery of compute power, database storage, and applications over the internet with pay-as-you-go pricing.",
+      "The major cloud providers are Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP).",
+      "Serverless computing (like AWS Lambda) allows developers to run code without provisioning or managing underlying servers.",
+      "Docker containers package an application and its dependencies, ensuring it runs consistently across local and cloud servers.",
+      "Infrastructure as Code (IaC), using tools like Terraform, allows you to define and launch cloud servers using configuration files."
+    ]
+  },
+  "machine_learning": {
+    "keywords": ["machine learning", "ml", "supervised learning", "unsupervised learning", "regression", "classification"],
+    "responses": [
+      "Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.",
+      "Supervised learning trains models on labeled data (e.g. classification), whereas unsupervised learning finds patterns in unlabeled data (e.g. clustering).",
+      "Overfitting occurs when a model learns training data noise too well, failing to generalize to new, unseen testing data.",
+      "Popular Python libraries for Machine Learning include Scikit-Learn, Pandas, NumPy, and TensorFlow/PyTorch.",
+      "Features are the individual input variables used to make predictions, and labels are the target outputs the model predicts."
+    ]
+  },
+  "artificial_intelligence": {
+    "keywords": ["ai", "artificial intelligence", "deep learning", "llm", "neural networks", "nlp"],
+    "responses": [
+      "Artificial Intelligence (AI) refers to the simulation of human intelligence in machines programmed to think and learn.",
+      "Deep Learning is a subset of ML based on Artificial Neural Networks with multiple layers (hence 'deep') mimicking the brain.",
+      "Natural Language Processing (NLP) is the field of AI focused on enabling computers to understand and process human language.",
+      "Large Language Models (LLMs), like GPT or Gemini, are deep learning models trained on massive text datasets to generate human-like writing.",
+      "AI ethics and bias mitigation are critical topics when building models to ensure fair and non-discriminatory predictions."
+    ]
+  },
+  "data_science": {
+    "keywords": ["data science", "data analysis", "pandas", "data scientist", "matplotlib"],
+    "responses": [
+      "Data Science combines programming, mathematics, and domain expertise to extract actionable insights from structured and unstructured data.",
+      "The standard data science workflow includes Data Collection, Cleaning, Exploratory Data Analysis (EDA), Modeling, and Visualization.",
+      "Pandas is the primary Python library for data manipulation, providing DataFrame structures to clean and analyze tables.",
+      "Data visualization tools (like Matplotlib, Seaborn, or Tableau) represent complex trends through charts and dashboards.",
+      "Data scientists must understand statistics and probability to design valid A/B tests and validate model hypotheses."
+    ]
+  },
+  "cybersecurity": {
+    "keywords": ["cybersecurity", "security", "hacking", "encryption", "firewall", "owasp", "penetration testing"],
+    "responses": [
+      "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks and unauthorized access.",
+      "OWASP Top 10 lists the most critical web application security risks, including SQL Injection, Cross-Site Scripting (XSS), and Broken Authentication.",
+      "Encryption converts readable data (plaintext) into an unreadable format (ciphertext) using cryptographic keys to preserve privacy.",
+      "Multi-factor authentication (MFA) adds a layer of security by requiring two or more verification factors to gain system access.",
+      "Firewalls monitor and filter incoming and outgoing network traffic based on an organization's previously established security rules."
+    ]
+  },
+  "projects": {
+    "keywords": ["project", "projects", "major project", "minor project", "project ideas", "web project", "portfolio project"],
+    "responses": [
+      "Build projects that solve real-world problems instead of cloning popular sites (e.g., build an automated scheduler rather than a Netflix clone).",
+      "Deploy your projects publicly (using platforms like Vercel, Netlify, or Render) and link them in your resume.",
+      "Create a detailed README file for every project on GitHub, including setup instructions, system architecture, and screenshots.",
+      "Incorporate core features like user authentication, database operations, APIs, and proper error handling in your apps.",
+      "Add a unique feature to your project, such as data caching, email notifications, or interactive analytics dashboards to stand out."
+    ]
+  },
+  "internships": {
+    "keywords": ["internship", "intern", "summer internship", "internship application", "how to get intern"],
+    "responses": [
+      "Apply early for summer internships. Start checking job portals 6-8 months before your target start date.",
+      "Reach out to software engineers and recruiters on LinkedIn with a polite, personalized message attaching your resume.",
+      "Participate in hackathons and open-source contributions. They are highly valued when applying for internships.",
+      "Tailor your resume for the internship role, highlighting relevant coursework, personal projects, and technical skills.",
+      "During internships, focus on learning, asking questions, and understanding the company's product development lifecycle."
+    ]
+  },
+  "placements": {
+    "keywords": ["placement", "campus placement", "placements", "job placement", "job prep", "campus recruitment"],
+    "responses": [
+      "Campus placement preparation should focus on three areas: Aptitude Tests, DSA, and Core CS Fundamentals (DBMS, OOPs).",
+      "Maintain a strong Academic GPA (usually 7.0+ CGPA) to ensure you clear the initial CGPA cutoff limits for top companies.",
+      "Prepare a 1-minute self-introduction that highlights your best projects, internships, and technical skills clearly.",
+      "Practice mock aptitude tests regularly. Speed and accuracy in quantitative analysis are critical to clearing round one.",
+      "Research the past hiring patterns and interview questions of the companies visiting your campus."
+    ]
+  },
+  "career_guidance": {
+    "keywords": ["career", "future", "guidance", "roadmap", "career plan", "career growth"],
+    "responses": [
+      "Define your short-term and long-term career goals. Choose a domain (Web Dev, Data, Cloud) and stick to its roadmap.",
+      "Never stop learning. The tech industry evolves rapidly; dedicating 30 minutes daily to reading tech articles is highly beneficial.",
+      "Focus heavily on practical, hands-on experience by building projects and contributing to open-source software.",
+      "Build a strong personal brand. Share your learning journey, projects, and achievements publicly on LinkedIn and GitHub.",
+      "Find a mentor in your target field. Their experience can help you navigate career decisions and avoid common mistakes."
+    ]
+  },
+  "networking": {
+    "keywords": ["networking", "network", "professional network", "meetups", "connections"],
+    "responses": [
+      "Networking is about building genuine, mutually beneficial relationships, not just asking for job referrals.",
+      "Engage with other developers' content. Leave thoughtful comments on tech blogs, LinkedIn posts, and GitHub issues.",
+      "Attend local tech meetups, conferences, and webinars. Face-to-face interactions are highly effective for building connections.",
+      "Help others in tech communities (like Discord or StackOverflow). Helping resolve bugs is a great way to network.",
+      "When reaching out to someone, state clearly who you are, what you admire about their work, and keep your initial message brief."
+    ]
+  },
+  "linkedin": {
+    "keywords": ["linkedin", "linkedin profile", "connections request", "profile optimization", "linkedin tips"],
+    "responses": [
+      "Optimize your LinkedIn profile. Use a professional photo, a clear headline showing your stack, and write a detailed 'About' summary.",
+      "When sending connection requests to professionals, always include a personalized note explaining why you want to connect.",
+      "Regularly share updates about what you are learning, the projects you are building, and hackathons you participate in.",
+      "Request recommendations from your professors, peers, or internship managers to build credibility on your profile.",
+      "Use the 'Featured' section of your profile to link your GitHub portfolio, personal website, and best deployed projects."
+    ]
+  },
+  "communication_skills": {
+    "keywords": ["communication", "communication skills", "speaking", "active listening", "verbal skills"],
+    "responses": [
+      "Active listening is as important as speaking. Pay full attention, understand context, and ask clarifying questions.",
+      "Practice presenting technical concepts to non-technical audiences. Explaining code simply shows deep understanding.",
+      "Read books, watch tech talks, and practice speaking in front of a mirror or recording yourself to improve clarity.",
+      "Join public speaking clubs or participate in college debates and presentations to build verbal confidence.",
+      "In professional environments, keep your emails and messages concise, polite, structured, and free of grammatical errors."
+    ]
+  },
+  "leadership": {
+    "keywords": ["leadership", "team leader", "management", "leading projects", "lead"],
+    "responses": [
+      "Leadership in tech is about enabling others, clearing blockers, and making collaborative decisions.",
+      "Take initiative. Volunteer to lead college projects, organize tech events, or mentor junior students.",
+      "Learn to delegate tasks based on your team members' strengths rather than doing all the work yourself.",
+      "Develop empathy. Listen to your team's feedback, handle conflicts calmly, and appreciate contributions.",
+      "Focus on problem-solving. When a project faces a blocker, lead by proposing actionable solutions instead of assigning blame."
+    ]
+  },
+  "productivity": {
+    "keywords": ["productivity", "focus", "work efficiency", "motivation", "discipline"],
+    "responses": [
+      "Discipline outperforms motivation. Set daily coding times and stick to them consistently.",
+      "Use the Pomodoro Technique: Focus on work for 25 minutes, followed by a 5-minute break. Repeat 4 times and take a longer break.",
+      "Minimize distractions. Place your phone in another room and use website blockers when studying or coding.",
+      "Write down your top 3 tasks for the next day before going to bed. This keeps you focused when you start your day.",
+      "Avoid multitasking. Focusing on one single programming task yields higher quality code and faster completion."
+    ]
+  },
+  "time_management": {
+    "keywords": ["time management", "schedule", "prioritization", "planning", "eisenhower matrix"],
+    "responses": [
+      "Prioritize tasks using the Eisenhower Matrix: categorize items into Urgent/Important, Important/Not Urgent, etc.",
+      "Timebox your calendar. Assign specific blocks of time in your day for coding, college lectures, relaxation, and physical exercise.",
+      "Learn to say no. Do not overcommit to too many projects, clubs, or assignments that compromise your core study time.",
+      "Track where your time goes for one week. You will identify time-wasting patterns and adjust your schedule accordingly.",
+      "Break large tasks (like building a full-stack project) into small, daily deliverables that are easy to schedule."
+    ]
+  },
+  "mca": {
+    "keywords": ["mca", "masters of computer applications", "mca career", "mca syllabus", "mca value"],
+    "responses": [
+      "An MCA (Master of Computer Applications) is a professional master's degree focusing on software development and systems.",
+      "Core subjects in MCA include Data Structures, Advanced Database Systems, Software Engineering, Cloud Computing, and Web Technologies.",
+      "MCA graduates are eligible for all major IT placement drives, matching B.Tech computer science roles in the industry.",
+      "During your MCA, focus heavily on building practical full-stack projects alongside standard academic syllabus.",
+      "Prepare for MCA placement drives by practicing DSA consistently and revising core computer science concepts."
+    ]
+  },
+  "higher_studies": {
+    "keywords": ["higher studies", "masters", "ms", "phd", "university application", "sop", "lor"],
+    "responses": [
+      "Research target universities carefully. Check their curriculum, faculty research papers, and placement statistics.",
+      "Start preparing for exams like GRE, TOEFL, IELTS, or GATE at least 10-12 months before the application deadlines.",
+      "Build a strong academic profile by publishing research papers or contributing to significant open-source projects.",
+      "Your Statement of Purpose (SOP) should tell a logical story about your academic journey, projects, and future research goals.",
+      "Obtain Letter of Recommendations (LORs) from professors or managers who have closely supervised your projects."
+    ]
+  },
+  "software_engineering": {
+    "keywords": ["software engineering", "sdlc", "agile", "scrum", "software development lifecycle", "solid principles"],
+    "responses": [
+      "Software Engineering is the systematic application of engineering principles to the development of software.",
+      "The Software Development Life Cycle (SDLC) includes Planning, Analysis, Design, Implementation, Testing, and Maintenance.",
+      "Agile and Scrum methodologies focus on iterative software development, delivering working code in 2-4 week sprints.",
+      "Learn SOLID principles (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) to write clean, maintainable object-oriented code.",
+      "Writing automated unit tests ensures your code changes do not break existing features in production systems."
+    ]
+  }
+}
